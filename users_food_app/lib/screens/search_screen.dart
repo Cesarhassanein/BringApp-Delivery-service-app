@@ -12,11 +12,11 @@ class SearchScreen extends StatefulWidget {
 }
 
 class _SearchScreenState extends State<SearchScreen> {
-  Future<QuerySnapshot>? restaurantsDocumentsList;
+  Future<QuerySnapshot>? suppliersDocumentsList;
   String sellerNameText = "";
 
   initSearchingRestaurant(String textEntered) {
-    restaurantsDocumentsList = FirebaseFirestore.instance
+    suppliersDocumentsList = FirebaseFirestore.instance
         .collection("sellers")
         .where("sellerName", isGreaterThanOrEqualTo: textEntered)
         .get();
@@ -33,7 +33,7 @@ class _SearchScreenState extends State<SearchScreen> {
               end: FractionalOffset(5.0, -1.0),
               colors: [
                 Color(0xFFFFFFFF),
-                Color(0xFFFAC898),
+                Color(0xFFB3E5FC),
               ],
             ),
           ),
@@ -47,7 +47,7 @@ class _SearchScreenState extends State<SearchScreen> {
             initSearchingRestaurant(textEntered);
           },
           decoration: InputDecoration(
-            hintText: "Search Restaurant here",
+            hintText: "Search Water Supplier here",
             hintStyle: const TextStyle(color: Colors.black),
             border: InputBorder.none,
             suffixIcon: IconButton(
@@ -74,12 +74,12 @@ class _SearchScreenState extends State<SearchScreen> {
             end: FractionalOffset(5.0, -1.0),
             colors: [
               Color(0xFFFFFFFF),
-              Color(0xFFFAC898),
+              Color(0xFFB3E5FC),
             ],
           ),
         ),
         child: FutureBuilder<QuerySnapshot>(
-          future: restaurantsDocumentsList,
+          future: suppliersDocumentsList,
           builder: (context, snapshot) {
             return snapshot.hasData
                 ? ListView.builder(
@@ -93,7 +93,7 @@ class _SearchScreenState extends State<SearchScreen> {
                         context: context,
                       );
                     })
-                : const Center(child: Text("No Record Found"));
+                : const Center(child: Text("No suppliers found"));
           },
         ),
       ),

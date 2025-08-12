@@ -53,7 +53,7 @@ class _ItemDetailsScreenState extends State<ItemDetailsScreen> {
                                 end: FractionalOffset(1.0, 1.0),
                                 colors: [
                                   Color(0xFFFFFFFF),
-                                  Color(0xFFFAC898),
+                                  Color(0xFFB3E5FC),
                                 ],
                               ),
                             ),
@@ -89,7 +89,7 @@ class _ItemDetailsScreenState extends State<ItemDetailsScreen> {
               ),
             ),
             Container(
-              color: const Color(0xFFFAC898),
+              color: const Color(0xFFB3E5FC),
               height: MediaQuery.of(context).size.height,
               child: Padding(
                 padding:
@@ -123,19 +123,19 @@ class _ItemDetailsScreenState extends State<ItemDetailsScreen> {
                               borderRadius:
                                   const BorderRadius.all(Radius.circular(10)),
                               border: Border.all(
-                                color: Colors.amber,
+                                color: Colors.lightBlue,
                                 width: 2,
                               ),
                             ),
                             incIconDecoration: const BoxDecoration(
-                              color: Colors.amber,
+                              color: Colors.lightBlue,
                               borderRadius: BorderRadius.only(
                                 bottomLeft: Radius.circular(10),
                               ),
                             ),
                             separateIcons: true,
                             decIconDecoration: const BoxDecoration(
-                              color: Colors.amber,
+                              color: Colors.lightBlue,
                               borderRadius: BorderRadius.only(
                                 topLeft: Radius.circular(10),
                               ),
@@ -251,8 +251,8 @@ class _ItemDetailsScreenState extends State<ItemDetailsScreen> {
                                 end: Alignment.bottomRight,
                                 stops: [0.0, 1.0],
                                 colors: [
-                                  Colors.amber,
-                                  Colors.black,
+                                  Color(0xFF4FC3F7),
+                                  Color(0xFF0D47A1),
                                 ],
                               ),
                               color: Colors.deepPurple.shade300,

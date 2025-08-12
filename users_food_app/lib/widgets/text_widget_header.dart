@@ -19,7 +19,7 @@ class TextWidgetHeader extends SliverPersistentHeaderDelegate {
             end: FractionalOffset(5.0, -1.0),
             colors: [
               Color(0xFFFFFFFF),
-              Color(0xFFFAC898),
+              Color(0xFFB3E5FC),
             ],
           ),
         ),
@@ -34,7 +34,7 @@ class TextWidgetHeader extends SliverPersistentHeaderDelegate {
             textStyle: const TextStyle(
               fontSize: 20,
               fontWeight: FontWeight.bold,
-              color: Colors.black,
+              color: Color(0xFF0D47A1),
             ),
           ),
         ),
@@ -43,10 +43,10 @@ class TextWidgetHeader extends SliverPersistentHeaderDelegate {
   }
 
   @override
-  double get maxExtent => 50;
+  double get maxExtent => 56;
 
   @override
-  double get minExtent => 50;
+  double get minExtent => 56;
 
   @override
   bool shouldRebuild(covariant SliverPersistentHeaderDelegate oldDelegate) =>

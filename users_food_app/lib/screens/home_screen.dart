@@ -43,7 +43,7 @@ class _HomeScreenState extends State<HomeScreen> {
             end: FractionalOffset(5.0, -1.0),
             colors: [
               Color(0xFFFFFFFF),
-              Color(0xFFFAC898),
+              Color(0xFFB3E5FC),
             ],
           ),
         ),
@@ -53,7 +53,7 @@ class _HomeScreenState extends State<HomeScreen> {
             SliverAppBar(
               elevation: 1,
               pinned: true,
-              backgroundColor: const Color(0xFFFAC898),
+              backgroundColor: const Color(0xFFB3E5FC),
               foregroundColor: Colors.black,
               expandedHeight: 50,
               flexibleSpace: Container(
@@ -63,13 +63,13 @@ class _HomeScreenState extends State<HomeScreen> {
                     end: FractionalOffset(4.0, -1.0),
                     colors: [
                       Color(0xFFFFFFFF),
-                      Color(0xFFFAC898),
+                      Color(0xFFB3E5FC),
                     ],
                   ),
                 ),
                 child: FlexibleSpaceBar(
                   title: Text(
-                    'Restaurants',
+                    'Water Suppliers',
                     style: GoogleFonts.lato(
                       textStyle: const TextStyle(
                           fontSize: 15,
@@ -88,7 +88,7 @@ class _HomeScreenState extends State<HomeScreen> {
                       padding: const EdgeInsets.all(8),
                       decoration: const BoxDecoration(
                         shape: BoxShape.circle,
-                        color: Colors.amber,
+                        color: Colors.lightBlue,
                       ),
                       child: const Icon(Icons.exit_to_app),
                     ),
@@ -107,7 +107,7 @@ class _HomeScreenState extends State<HomeScreen> {
                 ),
               ],
             ),
-            //Carausel
+            //Carousel
             const SliverToBoxAdapter(
               child: UserInformation(),
             ),

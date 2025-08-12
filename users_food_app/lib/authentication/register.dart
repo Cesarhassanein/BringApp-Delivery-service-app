@@ -189,7 +189,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
             end: FractionalOffset(5.0, -1.0),
             colors: [
               Color(0xFFFFFFFF),
-              Color(0xFFFAC898),
+              Color(0xFFB3E5FC),
             ],
           ),
         ),
@@ -293,8 +293,8 @@ class _RegisterScreenState extends State<RegisterScreen> {
                       end: Alignment.bottomRight,
                       stops: [0.0, 1.0],
                       colors: [
-                        Colors.amber,
-                        Colors.black,
+                        Color(0xFF4FC3F7),
+                        Color(0xFF0D47A1),
                       ],
                     ),
                     color: Colors.deepPurple.shade300,

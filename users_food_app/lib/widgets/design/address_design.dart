@@ -238,7 +238,7 @@ class _AddressDesignState extends State<AddressDesign> {
                   },
                   child: const Text("Check on Maps"),
                   style: ElevatedButton.styleFrom(
-                    backgroundColor: Colors.amber,
+                    backgroundColor: Colors.lightBlue,
                   ),
                 ),
                 //button
@@ -260,7 +260,7 @@ class _AddressDesignState extends State<AddressDesign> {
                         },
                         child: const Text("Proceed"),
                         style: ElevatedButton.styleFrom(
-                          backgroundColor: Colors.green,
+                          backgroundColor: Colors.lightBlueAccent,
                         ),
                       )
                     : Container()

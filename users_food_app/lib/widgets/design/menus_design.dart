@@ -43,7 +43,7 @@ class _MenusDesignWidgetState extends State<MenusDesignWidget> {
                   textStyle: const TextStyle(
                     fontSize: 20,
                     fontWeight: FontWeight.bold,
-                    color: Colors.orange,
+                    color: Colors.lightBlue,
                   ),
                 ),
               ),
