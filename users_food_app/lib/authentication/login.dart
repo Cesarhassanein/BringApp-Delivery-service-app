@@ -151,7 +151,7 @@ class _LoginScreenState extends State<LoginScreen> {
             end: FractionalOffset(5.0, -1.0),
             colors: [
               Color(0xFFFFFFFF),
-              Color(0xFFFAC898),
+              Color(0xFF90CAF9),
             ],
           ),
         ),
@@ -164,8 +164,8 @@ class _LoginScreenState extends State<LoginScreen> {
                 child: HeaderWidget(
                   _headerHeight,
                   true,
-                  Icons.food_bank,
-                ), //let's create a common header widget
+                  Icons.water_drop,
+                ), //updated icon for water ordering app
               ),
               const SizedBox(height: 50),
               Center(
@@ -224,11 +224,11 @@ class _LoginScreenState extends State<LoginScreen> {
                           end: Alignment.bottomRight,
                           stops: [0.0, 1.0],
                           colors: [
-                            Colors.amber,
-                            Colors.black,
+                            Colors.lightBlue,
+                            Colors.blueAccent,
                           ],
                         ),
-                        color: Colors.deepPurple.shade300,
+                        color: Colors.blue.shade300,
                         borderRadius: BorderRadius.circular(30),
                       ),
                       child: ElevatedButton(

@@ -36,10 +36,12 @@ class MyApp extends StatelessWidget {
         )
       ],
       child: MaterialApp(
-        title: 'Users App',
+        title: 'Water Ordering App',
         debugShowCheckedModeBanner: false,
         theme: ThemeData(
-          primarySwatch: Colors.amber,
+          useMaterial3: true,
+          colorSchemeSeed: Colors.blueAccent,
+          brightness: Brightness.light,
         ),
         home: const SplashScreen(),
       ),

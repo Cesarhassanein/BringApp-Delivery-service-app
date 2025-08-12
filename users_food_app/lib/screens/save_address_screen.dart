@@ -59,7 +59,7 @@ class SaveAddressScreen extends StatelessWidget {
       appBar: PreferredSize(
         preferredSize: const Size.fromHeight(kToolbarHeight),
         child: SimpleAppBar(
-          title: "iFood",
+          title: "WaterNow",
         ),
       ),
       floatingActionButton: FloatingActionButton.extended(
