@@ -23,7 +23,7 @@ class MyDrawer extends StatelessWidget {
             end: FractionalOffset(5.0, -1.0),
             colors: [
               Color(0xFFFFFFFF),
-              Color(0xFFFAC898),
+              Color(0xFFB3E5FC),
             ],
           ),
         ),
@@ -49,7 +49,7 @@ class MyDrawer extends StatelessWidget {
                             shape: BoxShape.circle,
                             boxShadow: [
                               BoxShadow(
-                                color: Colors.amber.withOpacity(0.4),
+                                color: Colors.lightBlueAccent.withOpacity(0.4),
                                 offset: const Offset(-1, 10),
                                 blurRadius: 10,
                               )

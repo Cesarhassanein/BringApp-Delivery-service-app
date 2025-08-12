@@ -60,7 +60,7 @@ class _AddressDesignState extends State<AddressDesign> {
                     Radio(
                       groupValue: widget.currentIndex!,
                       value: widget.value!,
-                      activeColor: Colors.green,
+                      activeColor: Colors.blue,
                       onChanged: (val) {
                         //provider
                         Provider.of<AddressChanger>(context, listen: false)
@@ -238,7 +238,7 @@ class _AddressDesignState extends State<AddressDesign> {
                   },
                   child: const Text("Check on Maps"),
                   style: ElevatedButton.styleFrom(
-                    backgroundColor: Colors.amber,
+                    backgroundColor: Colors.blueAccent,
                   ),
                 ),
                 //button
@@ -260,7 +260,7 @@ class _AddressDesignState extends State<AddressDesign> {
                         },
                         child: const Text("Proceed"),
                         style: ElevatedButton.styleFrom(
-                          backgroundColor: Colors.green,
+                          backgroundColor: Colors.blue,
                         ),
                       )
                     : Container()

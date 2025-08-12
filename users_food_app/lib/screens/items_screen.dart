@@ -34,7 +34,7 @@ class _ItemsScreenState extends State<ItemsScreen> {
             end: FractionalOffset(5.0, -1.0),
             colors: [
               Color(0xFFFFFFFF),
-              Color(0xFFFAC898),
+              Color(0xFFB3E5FC),
             ],
           ),
         ),
@@ -44,7 +44,7 @@ class _ItemsScreenState extends State<ItemsScreen> {
               pinned: true,
               delegate: TextWidgetHeader(
                 title: widget.model!.menuTitle.toString().toUpperCase() +
-                    "'s Menu Items",
+                    "'s Water Items",
               ),
             ),
             const SliverToBoxAdapter(

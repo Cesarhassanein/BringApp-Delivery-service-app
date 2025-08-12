@@ -23,7 +23,7 @@ class SimpleAppBar extends StatelessWidget with PreferredSizeWidget {
             end: FractionalOffset(4.0, -1.0),
             colors: [
               Color(0xFFFFFFFF),
-              Color(0xFFFAC898),
+              Color(0xFFB3E5FC),
             ],
           ),
         ),
