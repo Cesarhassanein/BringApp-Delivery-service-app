@@ -46,7 +46,7 @@ class _AddressScreenState extends State<AddressScreen> {
             ),
           ),
         ),
-        backgroundColor: Colors.amber,
+        backgroundColor: Colors.lightBlue,
         icon: const Icon(
           Icons.add_location,
           color: Colors.white,
@@ -68,7 +68,7 @@ class _AddressScreenState extends State<AddressScreen> {
             end: FractionalOffset(4.0, -1.0),
             colors: [
               Color(0xFFFFFFFF),
-              Color(0xFFFAC898),
+              Color(0xFFB3E5FC),
             ],
           ),
         ),

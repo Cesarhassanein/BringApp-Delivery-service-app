@@ -36,10 +36,10 @@ class MyApp extends StatelessWidget {
         )
       ],
       child: MaterialApp(
-        title: 'Users App',
+        title: 'AquaGo',
         debugShowCheckedModeBanner: false,
         theme: ThemeData(
-          primarySwatch: Colors.amber,
+          primarySwatch: Colors.lightBlue,
         ),
         home: const SplashScreen(),
       ),

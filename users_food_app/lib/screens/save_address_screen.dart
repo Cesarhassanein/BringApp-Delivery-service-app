@@ -59,7 +59,7 @@ class SaveAddressScreen extends StatelessWidget {
       appBar: PreferredSize(
         preferredSize: const Size.fromHeight(kToolbarHeight),
         child: SimpleAppBar(
-          title: "iFood",
+          title: "AquaGo",
         ),
       ),
       floatingActionButton: FloatingActionButton.extended(
@@ -91,6 +91,7 @@ class SaveAddressScreen extends StatelessWidget {
             });
           }
         },
+        backgroundColor: Colors.lightBlue,
         label: const Text("Save"),
         icon: const Icon(
           Icons.check,
@@ -104,7 +105,7 @@ class SaveAddressScreen extends StatelessWidget {
               child: Padding(
                 padding: EdgeInsets.all(8),
                 child: Text(
-                  "Save New Address: ",
+                  "Save Delivery Address:",
                   style: TextStyle(
                     color: Colors.black,
                     fontWeight: FontWeight.bold,

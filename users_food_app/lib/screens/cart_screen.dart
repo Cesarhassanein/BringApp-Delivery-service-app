@@ -49,7 +49,7 @@ class _CartScreenState extends State<CartScreen> {
               end: FractionalOffset(5.0, -1.0),
               colors: [
                 Color(0xFFFFFFFF),
-                Color(0xFFFAC898),
+                Color(0xFFB3E5FC),
               ],
             ),
           ),
@@ -61,7 +61,7 @@ class _CartScreenState extends State<CartScreen> {
                 onPressed: () {},
                 icon: const Icon(
                   Icons.shopping_cart,
-                  color: Colors.orange,
+                  color: Colors.lightBlue,
                 ),
               ),
               Positioned(
@@ -70,7 +70,7 @@ class _CartScreenState extends State<CartScreen> {
                     const Icon(
                       Icons.brightness_1,
                       size: 20,
-                      color: Colors.green,
+                      color: Colors.lightBlueAccent,
                     ),
                     Positioned(
                       top: 3,
@@ -118,7 +118,7 @@ class _CartScreenState extends State<CartScreen> {
                 "Clear Cart",
                 style: TextStyle(fontSize: 16),
               ),
-              backgroundColor: Colors.amber,
+              backgroundColor: Colors.lightBlue,
               icon: const Icon(Icons.clear_all),
               onPressed: () {
                 clearCartNow(context);
@@ -138,7 +138,7 @@ class _CartScreenState extends State<CartScreen> {
                 "Check Out",
                 style: TextStyle(fontSize: 16),
               ),
-              backgroundColor: Colors.amber,
+              backgroundColor: Colors.lightBlue,
               icon: const Icon(Icons.navigate_next),
               onPressed: () {
                 Navigator.push(
@@ -162,7 +162,7 @@ class _CartScreenState extends State<CartScreen> {
             end: FractionalOffset(2.0, -1.0),
             colors: [
               Color(0xFFFFFFFF),
-              Color(0xFFFAC898),
+              Color(0xFFB3E5FC),
             ],
           ),
         ),
@@ -183,7 +183,7 @@ class _CartScreenState extends State<CartScreen> {
                     child: cartProvider.count == 0
                         ? Container()
                         : Text(
-                            "Total Price: ${"\$" + amountProvider.tAmount.toString()}",
+                            "Total Amount: ${"\$" + amountProvider.tAmount.toString()}",
                             style: GoogleFonts.lato(
                               textStyle: const TextStyle(
                                 fontSize: 20,

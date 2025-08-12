@@ -72,7 +72,7 @@ class _SplashScreenState extends State<SplashScreen>
   Widget build(BuildContext context) {
     var screenHeight = MediaQuery.of(context).size.height;
     return Scaffold(
-      backgroundColor: const Color(0xFFFAC898),
+      backgroundColor: const Color(0xFFB3E5FC),
       body: Stack(
         children: [
           // White Container top half
@@ -118,7 +118,7 @@ class _SplashScreenState extends State<SplashScreen>
                     opacity: animateCafeText ? 1 : 0,
                     duration: const Duration(seconds: 1),
                     child: Text(
-                      'Order FOOD'.toUpperCase(),
+                      'Order WATER'.toUpperCase(),
                       style: GoogleFonts.lato(
                         fontSize: 27,
                         fontWeight: FontWeight.bold,
@@ -152,7 +152,7 @@ class _BottomPart extends StatelessWidget {
           mainAxisSize: MainAxisSize.min,
           children: [
             Text(
-              'Find The Food for You',
+              'Find The Water You Need',
               style: GoogleFonts.lato(
                 fontSize: 27,
                 fontWeight: FontWeight.bold,
@@ -161,8 +161,8 @@ class _BottomPart extends StatelessWidget {
             ),
             const SizedBox(height: 30.0),
             Text(
-              'We make it simple to find a food for you. '
-              'enter your address and let us do the rest.',
+              'We make it simple to get water delivered. '
+              'Enter your address and let us do the rest.',
               style: GoogleFonts.lato(
                 fontSize: 15,
                 fontWeight: FontWeight.normal,

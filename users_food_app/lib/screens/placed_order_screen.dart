@@ -93,7 +93,7 @@ class _PlacedOrderScreenState extends State<PlacedOrderScreen> {
             end: FractionalOffset(4.0, -1.0),
             colors: [
               Color(0xFFFFFFFF),
-              Color(0xFFFAC898),
+              Color(0xFFB3E5FC),
             ],
           ),
         ),
@@ -115,8 +115,8 @@ class _PlacedOrderScreenState extends State<PlacedOrderScreen> {
                   end: Alignment.bottomRight,
                   stops: [0.0, 1.0],
                   colors: [
-                    Colors.amber,
-                    Colors.black,
+                    Color(0xFF4FC3F7),
+                    Color(0xFF0D47A1),
                   ],
                 ),
                 color: Colors.deepPurple.shade300,
