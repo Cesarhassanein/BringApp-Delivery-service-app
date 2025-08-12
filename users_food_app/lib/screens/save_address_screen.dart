@@ -59,7 +59,7 @@ class SaveAddressScreen extends StatelessWidget {
       appBar: PreferredSize(
         preferredSize: const Size.fromHeight(kToolbarHeight),
         child: SimpleAppBar(
-          title: "iFood",
+          title: "Aqua Delivery",
         ),
       ),
       floatingActionButton: FloatingActionButton.extended(
@@ -116,7 +116,7 @@ class SaveAddressScreen extends StatelessWidget {
             ListTile(
               leading: const Icon(
                 Icons.person_pin_circle,
-                color: Colors.red,
+                color: Colors.blue,
                 size: 35,
               ),
               title: SizedBox(
@@ -143,13 +143,13 @@ class SaveAddressScreen extends StatelessWidget {
               ),
               icon: const Icon(
                 Icons.location_on,
-                color: Colors.red,
+                color: Colors.blue,
               ),
               style: ButtonStyle(
                 shape: MaterialStateProperty.all<RoundedRectangleBorder>(
                   RoundedRectangleBorder(
                     borderRadius: BorderRadius.circular(30),
-                    side: const BorderSide(color: Colors.orangeAccent),
+                    side: const BorderSide(color: Colors.lightBlueAccent),
                   ),
                 ),
               ),

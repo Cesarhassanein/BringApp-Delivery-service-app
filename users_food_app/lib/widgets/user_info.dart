@@ -23,7 +23,7 @@ class _UserInformationState extends State<UserInformation> {
           end: FractionalOffset(5.0, -6.0),
           colors: [
             Color(0xFFFFFFFF),
-            Color(0xFFFAC898),
+            Color(0xFFB3E5FC),
           ],
         ),
       ),
@@ -50,7 +50,7 @@ class _UserInformationState extends State<UserInformation> {
                 children: [
                   Container(
                     decoration: BoxDecoration(
-                      color: Colors.amber.withOpacity(0.4),
+                      color: Colors.lightBlueAccent.withOpacity(0.4),
                       borderRadius: BorderRadius.circular(15),
                     ),
                     padding: const EdgeInsets.all(5),
@@ -121,7 +121,7 @@ class _UserInformationState extends State<UserInformation> {
             mainAxisAlignment: MainAxisAlignment.spaceAround,
             children: [
               Text(
-                "Restaurants".toUpperCase(),
+                "Suppliers".toUpperCase(),
                 style: GoogleFonts.lato(
                   textStyle: const TextStyle(
                     fontSize: 15,
@@ -132,7 +132,7 @@ class _UserInformationState extends State<UserInformation> {
               ),
               Center(
                 child: Text(
-                  "Meals".toUpperCase(),
+                  "Water".toUpperCase(),
                   style: GoogleFonts.lato(
                     textStyle: const TextStyle(
                       fontSize: 15,

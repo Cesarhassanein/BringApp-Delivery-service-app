@@ -29,7 +29,7 @@ class _MyAppBarState extends State<MyAppBar> {
             end: FractionalOffset(5.0, -1.0),
             colors: [
               Color(0xFFFFFFFF),
-              Color(0xFFFAC898),
+              Color(0xFFB3E5FC),
             ],
           ),
         ),
@@ -48,7 +48,7 @@ class _MyAppBarState extends State<MyAppBar> {
               },
               icon: const Icon(
                 Icons.shopping_cart,
-                color: Colors.orange,
+                color: Colors.lightBlue,
               ),
             ),
             Positioned(
@@ -57,7 +57,7 @@ class _MyAppBarState extends State<MyAppBar> {
                   const Icon(
                     Icons.brightness_1,
                     size: 20,
-                    color: Colors.green,
+                    color: Colors.blue,
                   ),
                   Positioned(
                     top: 3,

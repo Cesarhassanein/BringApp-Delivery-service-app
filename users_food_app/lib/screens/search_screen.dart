@@ -33,7 +33,7 @@ class _SearchScreenState extends State<SearchScreen> {
               end: FractionalOffset(5.0, -1.0),
               colors: [
                 Color(0xFFFFFFFF),
-                Color(0xFFFAC898),
+                Color(0xFFB3E5FC),
               ],
             ),
           ),
@@ -47,7 +47,7 @@ class _SearchScreenState extends State<SearchScreen> {
             initSearchingRestaurant(textEntered);
           },
           decoration: InputDecoration(
-            hintText: "Search Restaurant here",
+            hintText: "Search water supplier",
             hintStyle: const TextStyle(color: Colors.black),
             border: InputBorder.none,
             suffixIcon: IconButton(
@@ -74,7 +74,7 @@ class _SearchScreenState extends State<SearchScreen> {
             end: FractionalOffset(5.0, -1.0),
             colors: [
               Color(0xFFFFFFFF),
-              Color(0xFFFAC898),
+              Color(0xFFB3E5FC),
             ],
           ),
         ),

@@ -33,7 +33,7 @@ class _MenusScreenState extends State<MenusScreen> {
               end: FractionalOffset(5.0, -1.0),
               colors: [
                 Color(0xFFFFFFFF),
-                Color(0xFFFAC898),
+                Color(0xFFB3E5FC),
               ],
             ),
           ),
@@ -54,7 +54,7 @@ class _MenusScreenState extends State<MenusScreen> {
           },
         ),
         title: Text(
-          widget.model!.sellerName.toString() + " Menus",
+          widget.model!.sellerName.toString() + " Water Products",
           style: GoogleFonts.lato(
             textStyle: const TextStyle(
               fontSize: 25,
@@ -74,7 +74,7 @@ class _MenusScreenState extends State<MenusScreen> {
             end: FractionalOffset(5.0, -1.0),
             colors: [
               Color(0xFFFFFFFF),
-              Color(0xFFFAC898),
+              Color(0xFFB3E5FC),
             ],
           ),
         ),

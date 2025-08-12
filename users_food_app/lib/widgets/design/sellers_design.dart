@@ -57,7 +57,7 @@ class _SellersDesignWidgetState extends State<SellersDesignWidget> {
                     Text(
                       widget.model!.sellerName!,
                       style: const TextStyle(
-                        color: Colors.orange,
+                        color: Colors.blue,
                         fontSize: 25,
                         fontFamily: "Acme",
                       ),
